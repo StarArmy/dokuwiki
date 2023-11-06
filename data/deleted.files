@@ -982,3 +982,7 @@ vendor/kissifrot/php-ixr/.editorconfig
 vendor/kissifrot/php-ixr/.gitignore
 _test/tests/inc/pageutils_resolve_mediaid.test.php
 _test/tests/inc/pageutils_resolve_pageid.test.php
+_test/tests/inc/auth_browseruid.test.php
+_test/tests/inc/cli_options.test.php
+_test/tests/inc/ixr_library_date.test.php
+_test/tests/inc/ixr_library_ixr_message.test.php
